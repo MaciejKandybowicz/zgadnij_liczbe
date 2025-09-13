@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gra: Zgadnij liczbę</title>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="https://d1nhio0ox7pgb.cloudfront.net/_img/o_collection_png/green_dark_grey/512x512/plain/symbol_questionmark.png" type="image/png">
+</head>
+<body>
+<div class="box">
+    <p id="message" class="message"></p>
+    <h2 id="rangeText">Zgadnij liczbę od 1 do 10</h2>
+    <input type="number" id="userGuess" placeholder="Podaj liczbę">
+    <button id="checkBtn">Sprawdź</button>
+    <button id="resetBtn">Reset</button>
+    <p id="feedback"></p>
+    <p>Liczba pozostałych prób: <span id="attempts">0</span></p>
+    <div id="history">
+        <h3>Poprzednie próby:</h3>
+        <ul id="attemptList"></ul>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+
+
